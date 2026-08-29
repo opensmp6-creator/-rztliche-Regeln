@@ -19,4 +19,11 @@ export default defineConfig(() => {
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },
   };
+  import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react' // oder dein genutztes Framework
+
+export default defineConfig({
+  plugins: [react()],
+  base: '/-rztliche-Regeln/',
+   })
 });
