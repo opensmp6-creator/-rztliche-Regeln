@@ -1,0 +1,6 @@
+{
+  "name": "Medical Department – Regelwerk",
+  "description": "Offizielles Dienstregelwerk und Einsatzleitfaden für das Medical Department mit interaktiver Suche, Sanktionskatalog und Prioritätenübersicht.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
